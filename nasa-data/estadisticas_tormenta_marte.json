@@ -1,19 +1,19 @@
 {
-  "ultima_actualizacion_utc": "2026-12-02T02:14:38Z",
+  "ultima_actualizacion_utc": "2026-12-03T07:07:19Z",
   "fuente": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/FLR",
-  "ventana_datos_nasa": "2026-11-25 a 2026-12-02",
-  "total_llamaradas_semana": 2,
-  "tasa_media_por_dia": 0.29,
-  "probabilidad_evento_por_dia": 0.2544,
-  "duracion_media_tormenta_seg": 16.1,
+  "ventana_datos_nasa": "2026-11-26 a 2026-12-03",
+  "total_llamaradas_semana": 3,
+  "tasa_media_por_dia": 0.44,
+  "probabilidad_evento_por_dia": 0.3562,
+  "duracion_media_tormenta_seg": 15.9,
   "configuracion_tiempo_juego": {
     "duracion_max_partida_seg": 420.0,
     "total_dias_juego": 5,
     "segundos_por_dia": 84.0
   },
   "distribucion_severidad": {
-    "C": 1.0,
-    "M": 0.0,
+    "C": 0.6667,
+    "M": 0.3333,
     "X": 0.0
   }
 }
