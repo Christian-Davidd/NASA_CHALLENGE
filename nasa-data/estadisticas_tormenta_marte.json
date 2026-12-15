@@ -1,7 +1,7 @@
 {
-  "ultima_actualizacion_utc": "2026-12-14T07:49:10Z",
+  "ultima_actualizacion_utc": "2026-12-15T10:02:01Z",
   "fuente": "https://ccmc.gsfc.nasa.gov/DONKI/WS/get/FLR",
-  "ventana_datos_nasa": "2026-12-07 a 2026-12-14",
+  "ventana_datos_nasa": "2026-12-08 a 2026-12-15",
   "total_llamaradas_semana": 2,
   "tasa_media_por_dia": 0.29,
   "probabilidad_evento_por_dia": 0.2544,
